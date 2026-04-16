@@ -123,7 +123,7 @@ const Dashboard = () => {
     <div>
       {/* Header & Filters */}
       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '1rem' }}>
-        <h2>Dashboard Financeiro</h2>
+        <h2>Meu controle Financeiro</h2>
         <div style={{ display: 'flex', gap: '1rem', alignItems: 'center' }}>
           <select 
             value={filterMonth} 
